@@ -3,9 +3,7 @@ Code for implementing a Joint Model of recurrent and terminal events with Discre
 
 
 ### Reference
-Masci C, Spreafico M & Ieva F. [Joint modelling of recurrent and terminal events with discretely-distributed non-parametric frailty: application on re-hospitalizations and death in heart failure patients](https://arxiv.org/abs/2311.04103). *arXiv:2311.04103*
-
-This repository also contains the code for conducting a simulation study that is not included in the arXiv preprint.
+Masci C, Spreafico M & Ieva F (2026). [Joint modelling of recurrent and terminal events with discretely-distributed non-parametric frailty: application on re-hospitalizations and death in heart failure patients](https://onlinelibrary.wiley.com/doi/10.1002/bimj.70206). *Biometrical Journal*, 68(6):e70206. doi: 10.1002/bimj.70206
 
 ### Data Availability
 We cannot provide the original administrative data analysed in Section 4 due to confidentiality restrictions. 
